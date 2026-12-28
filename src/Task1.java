@@ -5,7 +5,8 @@ public class Task1 {
         s.push(2);
         s.push(3);
 
-        s.set(0, 99);
+        System.out.println(s.peek());
+        System.out.println(s.size());
 
         System.out.println(s.pop());
         System.out.println(s.pop());
